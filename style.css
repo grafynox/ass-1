@@ -1,0 +1,142 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+nav {
+    display: flex;
+    max-width: 1200px;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    padding: 12px 0px;
+    background-color: rgb(255, 255, 255);
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 0px;
+
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    font-size: 15px;
+    color: rgb(49, 47, 47);
+}
+
+ul li a {
+    text-decoration: none;
+}
+
+.common-btn {
+    background-color: rgb(4, 4, 191);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 3px;
+    font-weight: 400;
+    font-size: 15px;
+    border: none;
+    align-items: center;
+}
+
+/*hero section*/
+.herobanner {
+    display: flex;
+}
+
+
+/*speaker section*/
+.meet-speaker {
+    margin: 60px auto;
+    text-align: center;
+}
+
+.Speaker-section-card-container {
+    margin: top 20px;
+
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px
+}
+
+.meet-speaker h2 {
+    margin-bottom: 30px;
+    gap: 20px;
+    font-weight: bolder;
+    font-size: 40px;
+
+}
+
+.Speaker-section-card {
+    border: 1px solid #c0bebe;
+    border-radius: 12px;
+    background-color: #fff;
+    text-align: left;
+    padding: 20px;
+}
+
+.cardtag {
+    color: rgb(0, 0, 253);
+    text-transform: uppercase;
+}
+
+/*spot*/
+.spot-section-container {
+    margin: top 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px
+}
+
+.spot-section {
+    border: 1px solid #c0bebe;
+    border-radius: 12px;
+    background-color: #fff;
+    text-align: left;
+    padding: 30px;
+    width: 250px;
+}
+
+.spot-section ul {
+    display: block;
+
+
+}
+
+.spot-section ul li {
+
+    display: list-item;
+    white-space: normal;
+    text-align: left;
+    margin-bottom: 12px;
+
+    margin-left: 20px;
+}
+
+.spot-section {
+    text-align: left;
+}
+
+.Search {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    border: 3px dashed #3498db;
+    border-radius: 8px;
+}
+
+h1 p {
+    text-align: center;
+}
